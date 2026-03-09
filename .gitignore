@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.parquet
+*.csv
+*.log
+.env
+.airflow/
+spark-warehouse/
+metastore_db/
